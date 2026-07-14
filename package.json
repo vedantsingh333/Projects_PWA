@@ -1,0 +1,23 @@
+{
+  "name": "projects_pwa",
+  "version": "1.0.0",
+  "description": "Setting up this repo for playwright automation framework",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vedantsingh333/Projects_PWA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vedantsingh333/Projects_PWA/issues"
+  },
+  "homepage": "https://github.com/vedantsingh333/Projects_PWA#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.0"
+  }
+}
